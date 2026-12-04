@@ -40,6 +40,5 @@ Wiring Connections
 | VCC / GND   | 5 V / GND | Power supply |
 
 # WARNING
--Check the enclosures STL to check if measurments apply to your ESP32 and the size of your USB cable, if not, feel free to modify it to your liking.
+- Check the enclosures STL to check if measurments apply to your ESP32 and the size of your USB cable, if not, feel free to modify it to your liking.
 
-Check 
